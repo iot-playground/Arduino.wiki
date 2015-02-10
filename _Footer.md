@@ -9,3 +9,5 @@ ESP8266 Arduino sensor examples:
 [ESP8266 air pressure and weather forecast sensor](http://iot-playground.com/2-uncategorised/21-esp8266-wifi-air-pressure-and-weather-forecast-sensor)
 
 [ESP8266 real time clock display](http://iot-playground.com/2-uncategorised/23-esp8266-wifi-real-time-clock-display)
+
+[ESP8266 LED dimmer](http://iot-playground.com/2-uncategorised/28-esp8266-wifi-led-dimmer)
